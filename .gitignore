@@ -27,3 +27,6 @@ dist-ssr
 *.provisionprofile
 *.pkg
 screenshots/
+
+# Personal Claude Code settings
+.claude/settings.local.json

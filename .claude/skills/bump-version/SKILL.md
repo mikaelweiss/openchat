@@ -25,7 +25,6 @@ Update the marketing version number across all config files in the project. Buil
    grep -n "version" src-tauri/tauri.conf.json | head -1
    grep -n "version" src-tauri/Cargo.toml | head -1
    grep "CFBundleShortVersionString" src-tauri/gen/apple/project.yml
-   grep "MARKETING_VERSION" src-tauri/gen/apple/open-chat.xcodeproj/project.pbxproj
    ```
 
 4. Report the results to the user. Remind them that build numbers are bumped automatically by `/release-ios` and `/release-desktop`.
@@ -38,7 +37,7 @@ The script updates these files:
 - `src-tauri/Cargo.toml` — `version` (package section only)
 - `src-tauri/gen/apple/project.yml` — `CFBundleShortVersionString`
 - `src-tauri/gen/apple/open-chat_iOS/Info.plist` — `CFBundleShortVersionString`
-- `src-tauri/gen/apple/open-chat.xcodeproj/project.pbxproj` — `MARKETING_VERSION`
+- `src-tauri/gen/apple/open-chat.xcodeproj/project.pbxproj` — `MARKETING_VERSION` (only if it exists locally; it is generated)
 - `src-tauri/Cargo.lock` — regenerated
 
 ## Build Numbers
